@@ -1,0 +1,9 @@
+<configs>
+
+	<append xpath="//trader_item_group[@name='groupRangedAll']">
+		<item name="gunRifleT0BoltAction22FVWW" quality="1,5"/>
+		<item name="gunHandgunT0RagingHornetFVWW" quality="1,5"/>
+		<item name="gunHandgunT0RugerMK4FVWW" quality="1,5"/>
+	</append>
+
+</configs>

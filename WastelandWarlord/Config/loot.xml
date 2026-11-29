@@ -1,0 +1,146 @@
+<configs>
+	
+	<!--.22 Loot Probability Template-->
+
+	<insertAfter xpath="//lootprobtemplate[@name='ProbT3']">
+		<lootprobtemplate name="Prob22FVWW">
+			<loot level="0,1" prob="0.68"/>
+			<loot level="2,3" prob="0.75"/>
+			<loot level="4,5" prob="0.81"/>
+			<loot level="6,7" prob="0.87"/>
+			<loot level="8, 9" prob="0.94"/>
+			<loot level="10,80" prob="1"/>
+			<loot level="81,83" prob="0.83"/>
+			<loot level="84,85" prob="0.88"/>
+			<loot level="86,88" prob="0.71"/>
+			<loot level="89,90" prob="0.75"/>
+			<loot level="91,92" prob="0.79"/>
+			<loot level="93,95" prob="0.59"/>
+			<loot level="96,97" prob="0.62"/>
+			<loot level="98,100" prob="0.41"/>
+			<loot level="101,102" prob="0.44"/>
+			<loot level="103,104" prob="0.22"/>
+			<loot level="105,107" prob="0.23"/>
+			<loot level="108,999999" prob="0"/>
+		</lootprobtemplate>
+	</insertAfter>
+
+	<!--Loot Quality Template-->
+<!--
+	<insertAfter xpath="//">
+		
+	</insertAfter>
+-->	
+	<!--empty group-->
+	<insertAfter xpath="/lootcontainers/lootgroup[@name='empty']">
+		<lootgroup name="FVWW22Empty" count="all"/>
+	</insertAfter>
+	
+	<!--New T0 22 Weapon Group-->
+	
+	<insertAfter xpath="//lootgroup[@name='FVWW22Empty']">
+					<!-- tier 0  -->
+		<lootgroup name="groupWeaponsT0_22calFVWW" count="1" loot_quality_template="qualPrimitiveItemsTemplate">
+			<item name="gunRifleT0BoltAction22FVWW"/>
+			<item name="gunHandgunT0RagingHornetFVWW"/>
+			<item name="gunHandgunT0RugerMK4FVWW"/>
+		</lootgroup>
+		
+		<!-- Pistol Group -->
+		<lootgroup name="groupWeaponsT0_22calPistolsFVWW" count="1" loot_quality_template="qualPrimitiveItemsTemplate">
+			<item name="gunHandgunT0RagingHornetFVWW"/>
+			<item name="gunHandgunT0RugerMK4FVWW"/>
+		</lootgroup>
+	</insertAfter>
+		
+	<!--New 22 Ammo Group-->
+	
+	<insertAfter xpath="//lootgroup[@name='group9mmSmall']">
+		<lootgroup name="group22calSmallFVWW">
+			<item name="ammo22BulletBallFVWW" count="12,16" loot_stage_count_mod="0.01"/>
+		</lootgroup>
+
+		<lootgroup name="group22calMediumFVWW">
+			<item name="ammo22BulletBallFVWW" count="20,40" loot_stage_count_mod="0.01"/>
+		</lootgroup>
+
+		<lootgroup name="group22calLargeFVWW">
+			<item name="ammo22BulletBallFVWW" count="50,70" loot_stage_count_mod="0.01"/>
+		</lootgroup>
+	</insertAfter>
+	
+	<!--Add Ammo Groups to Loot Groups-->
+	
+	<append xpath="//lootgroup[@name='groupAmmoSmall']">	
+		<item group="group22calSmallFVWW"/>
+	</append>
+
+	<append xpath="//lootgroup[@name='groupAmmoSmallNoArrow']">	
+		<item group="group22calSmallFVWW"/>
+	</append>
+
+	<append xpath="//lootgroup[@name='groupAmmoMedium']">	
+		<item group="group22calMediumFVWW"/>
+	</append>
+
+	<append xpath="//lootgroup[@name='groupAmmoMediumNoArrow']">	
+		<item group="group22calMediumFVWW"/>
+	</append>
+
+	<append xpath="//lootgroup[@name='groupAmmoLarge']">	
+		<item group="group22calLargeFVWW"/>
+	</append>
+	
+	<!--Add Weapons to Loot Groups-->
+	<append xpath="//lootgroup[@name='groupWeaponsT0_Ranged' or @name='groupWeaponsT0_All']">	
+		<item group="groupWeaponsT0_22calFVWW"/>
+	</append>
+	
+	<!--Weapons to Loot Containers-->
+
+	<append xpath="/lootcontainers/lootgroup[@name='groupSmallWeaponBag' or @name='groupLargeWeaponBag' or @name='groupGunRack' or @name='groupAmmoRackDisplay' or
+											 @name='groupGunSafeSecure' or @name='groupFootlockerWeapons01' or @name='groupFootlockerWeapons02' or
+											 @name='groupFootlockerWeapons01' or @name='groupCars02' or @name='groupCars03' or @name='groupPoliceCar03' or
+											 @name='groupCampingTents02' or @name='groupToilet02' or @name='groupHuntingRanged' or
+											 @name='groupHiddenStash02' or @name='groupLocker02' or @name='groupReinforcedChestT1_02' or
+											 @name='groupShotgunMessiahCrate01' or @name='groupSmallSafeLoot01' or @name='groupBuriedSuppliesT1_03' or
+											 @name='groupBuriedWeaponChest01']">
+		<item group="groupWeaponsT0_22calFVWW" loot_prob_template="Prob22FVWW" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupNightstand02' or @name='groupDesks02' or @name='groupGunRack' or @name='groupAmmoRackDisplay' or
+											 @name='groupGunSafeSecure' or @name='groupFootlockerWeapons01' or @name='groupFootlockerWeapons02' or
+											 @name='groupBackpacks02' or @name='groupPurse03' or @name='groupToilet02']">
+		<item group="groupWeaponsT0_22calPistolsFVWW" loot_prob_template="Prob22FVWW" force_prob="true"/>
+	</append>
+
+	<!--Quest Reward Tiers-->
+	<!--Tier 0-->
+	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletBall' and @loot_prob_template='QuestT0Prob']">
+		<item name="ammo22BulletBallFVWW" count="100" loot_prob_template="QuestT0Prob"/>
+	</insertAfter>
+	
+	<append xpath="//lootgroup[@name='groupQuestT0Firearms']">
+		<item name="questRewardBoltAction22BundleFVWW"/>
+	</append>
+	
+	
+	<!--Tier 1-->
+	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletBall' and @loot_prob_template='QuestT1Prob']">
+		<item name="ammo22BulletBallFVWW" count="200" loot_prob_template="QuestT1Prob"/>
+		<item name="ammo22BulletHPFVWW" count="100" loot_prob_template="QuestT1Prob"/>
+	</insertAfter>
+	
+	<!--Tier 2-->
+	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletHP' and @loot_prob_template='QuestT2Prob']">
+		<item name="ammo22BulletHPFVWW" count="200" loot_prob_template="QuestT2Prob"/>
+		<item name="ammo22BulletAPFVWW" count="100" loot_prob_template="QuestT2Prob"/>
+	</insertAfter>
+	
+	<!--Tier 3-->
+	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletAP' and @loot_prob_template='QuestT3Prob']">
+		<item name="ammo22BulletAPFVWW" count="200" loot_prob_template="QuestT3Prob"/>
+	</insertAfter>
+	
+	
+	
+</configs>

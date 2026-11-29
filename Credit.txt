@@ -1,0 +1,39 @@
+Thank you to the awesome folks below for the following assets:
+
+.22
+
+Survival rifle:
+
+Asset artist: Derro
+https://sketchfab.com/3d-models/22-rifle-8611d3bcb3e24c838b19e5f6f7e1bcca
+CC Attribution https://creativecommons.org/licenses/by/4.0/
+
+
+Taurus Raging Hornet:
+
+Original model (raging hunter) by: Oxenci
+https://sketchfab.com/3d-models/taurus-raging-hunter-460-69f38c63e62c44a180bda09a17820ea5
+CC Attribution https://creativecommons.org/licenses/by/4.0/
+
+FrenchVanillaGuy's modifications:
+	-Minor topology fixes
+	-New UVs in some parts of the asset
+	-Hornet barrel/cylinder
+	-Modified base colour of safety and cylinder release buttons
+	-Modified the rail to the mounted version used on the raging hornet
+	-Hornet label and grip colour retexture 
+
+
+Ruger Mk IV 22/45 Lite
+
+Asset Artist: 8sianDude
+https://sketchfab.com/3d-models/ruger-mk-iv-2245-lite-e73c970db8c54f21a4516069cb1ef000
+CC Attribution https://creativecommons.org/licenses/by/4.0/
+
+
+Ruger 10/22 Carbine:
+
+Asset Artist: 8sianDude
+https://www.cgtrader.com/3d-models/military/gun/ruger-1022-carbine
+CC Attribution https://creativecommons.org/licenses/by/4.0/
+

@@ -1,0 +1,19 @@
+<configs>
+<append xpath="/item_modifiers/item_modifier[@name='modGunReflexSight']">
+		<item_property_overrides name="gunHandgunT0RagingHornetFVWW">
+			<property name="ScopeCameraOffset" value="-0.0003,-.0077,.0"/> <!-- Left/Right, Down/Up, Back/Front --> 
+		</item_property_overrides>
+</append>
+
+<append xpath="/item_modifiers/item_modifier[@name='modGunReflexSight']">
+		<item_property_overrides name="gunHandgunT0RugerMK4FVWW">
+			<property name="ScopeCameraOffset" value="-0.0003,-.031,.0"/> <!-- Left/Right, Down/Up, Back/Front --> 
+		</item_property_overrides>
+</append>
+
+<append xpath="/item_modifiers/item_modifier[@name='modGunReflexSight']">
+		<item_property_overrides name="gunRifleT0BoltAction22FVWW">
+			<property name="ScopeCameraOffset" value="-0.0003,.045,.25"/> <!-- Left/Right, Down/Up, Back/Front --> 
+		</item_property_overrides>
+</append>
+</configs>
