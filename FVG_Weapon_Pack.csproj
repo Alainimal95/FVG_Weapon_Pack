@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{55C381F1-DFBD-4AA3-9D56-C2F3512BCCFE}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>FVG_Weapon_Pack</RootNamespace>
+    <AssemblyName>FVG_Weapon_Pack</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".gitignore" />
+    <Content Include="Credit.txt" />
+    <Content Include="FVG_Weapon_Pack\Config\biomes.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\blocks.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\buffs.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\entityclasses.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\entitygroups.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\items.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\item_modifiers.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\Localization.txt" />
+    <Content Include="FVG_Weapon_Pack\Config\loot.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\materials.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\progression.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\quests.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\recipes.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\spawning.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\traders.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\XUi\controls.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\XUi\styles.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\XUi\windows.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\XUi\xui.xml" />
+    <Content Include="FVG_Weapon_Pack\ModInfo.xml" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\ammo22BulletAPFVWW.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\ammo22BulletBallFVWW.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\ammo22BulletHPFVWW.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\DUMMY.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\gunHandgunT0RagingHornetFVWW.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\gunHandgunT0RugerMK4FVWW.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\gunRifleT0BoltAction22FVWW.png" />
+    <Content Include="FVG_Weapon_Pack\UIAtlases\UIAtlas\DUMMY.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="FVG_Weapon_Pack\Resources\assets\guns\22BoltActionFVWW.unity3d" />
+    <None Include="FVG_Weapon_Pack\Resources\assets\guns\ragingHornetFVWW.unity3d" />
+    <None Include="FVG_Weapon_Pack\Resources\assets\guns\rugerMK4FVWW.unity3d" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
