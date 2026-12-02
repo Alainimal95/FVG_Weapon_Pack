@@ -1,6 +1,6 @@
 <configs>
 
 	<setattribute xpath="/quests/quest[@id='intro_buried_supplies']/reward[@id='questRewardPipeBatonBundle']" name="id">
-	questRewardBoltAction22BundleFVWW</setattribute>
+	questRewardBoltAction22BundleFVG</setattribute>
 
 </configs>

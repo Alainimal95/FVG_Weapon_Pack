@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <xml>
-    <Name value="WastelandWarlord" />
-	<DisplayName value="Wasteland Warlord" />
-    <Description value="Weapons and ammo overhaul" />
+    <Name value="FVG_Weapon_Pack" />
+	<DisplayName value="FrenchVanillaGuy's Weapon Pack" />
+    <Description value="Weapons and ammo mod" />
     <Author value="FrenchVanillaGuy" />
-    <Version value="1.1.0" />
+    <Version value="1.2.0" />
 </xml>

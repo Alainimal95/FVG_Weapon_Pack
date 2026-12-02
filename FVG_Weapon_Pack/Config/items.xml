@@ -4,7 +4,7 @@
 
 					<!-- .22 cal Ammo -->
 
-<item name="ammo22BulletBallFVWW">
+<item name="ammo22BulletBallFVG">
 	<property name="Tags" value="ammo,ammo9mm"/>
 	<property name="DisplayType" value="ammoBullet"/>
 	<property name="HoldType" value="45"/>
@@ -18,7 +18,7 @@
 	<property name="Group" value="Ammo/Weapons,Ammo,Ranged Weapons"/>
 	<property name="SoundPickup" value="bullets_grab"/>
 	<property name="SoundPlace" value="bullets_place"/>
-	<effect_group name="ammo22BulletBallFVWW" tiered="false">
+	<effect_group name="ammo22BulletBallFVG" tiered="false">
 		<passive_effect name="EntityDamage" operation="base_set" value="22" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="BlockDamage" operation="base_set" value="4" tags="perkGunslinger"/>
 		<passive_effect name="BlockDamage" operation="base_add" value="12" tags="barrelExplosive"/>
@@ -27,8 +27,8 @@
 	</effect_group>
 </item>
 
-<item name="ammo22BulletHPFVWW">
-	<property name="Extends" value="ammo22BulletBallFVWW"/>
+<item name="ammo22BulletHPFVG">
+	<property name="Extends" value="ammo22BulletBallFVG"/>
 	<property name="Tags" value="ammo9mm"/>
 	<property name="DisplayType" value="ammoBulletHP"/>
 	<property name="CustomIconTint" value="bd0808"/>
@@ -38,7 +38,7 @@
 	<property name="UnlockedBy" value="perkPistolPeteHPAmmo"/> <!-- BOOK_PERK -->
 	<property name="SoundPickup" value="bullets_grab"/>
 	<property name="SoundPlace" value="bullets_place"/>
-	<effect_group name="ammo22BulletHPFVWW" tiered="false">
+	<effect_group name="ammo22BulletHPFVG" tiered="false">
 		<passive_effect name="EntityDamage" operation="base_set" value="25" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="BlockDamage" operation="base_set" value="5" tags="perkGunslinger"/>
 		<passive_effect name="BlockDamage" operation="base_add" value="11" tags="barrelExplosive"/>
@@ -48,8 +48,8 @@
 	</effect_group>
 </item>
 
-<item name="ammo22BulletAPFVWW">
-	<property name="Extends" value="ammo22BulletBallFVWW"/>
+<item name="ammo22BulletAPFVG">
+	<property name="Extends" value="ammo22BulletBallFVG"/>
 	<property name="Tags" value="ammo9mm"/>
 	<property name="DisplayType" value="ammoBulletAP"/>
 	<property name="CustomIconTint" value="2e2d2d"/>
@@ -59,7 +59,7 @@
 	<property name="UnlockedBy" value="perkPistolPeteAPAmmo"/> <!-- BOOK_PERK -->
 	<property name="SoundPickup" value="bullets_grab"/>
 	<property name="SoundPlace" value="bullets_place"/>
-	<effect_group name="ammo22BulletAPFVWW" tiered="false">
+	<effect_group name="ammo22BulletAPFVG" tiered="false">
 		<passive_effect name="EntityDamage" operation="base_set" value="28" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="BlockDamage" operation="base_set" value="6" tags="perkGunslinger"/>
 		<passive_effect name="BlockDamage" operation="base_add" value="10" tags="barrelExplosive"/>
@@ -85,18 +85,18 @@
 	</effect_group>
 </item>
 
-<item name="ammoBundle22BulletBallFVWW">
+<item name="ammoBundle22BulletBallFVG">
 	<property name="Extends" value="ammoBundleMaster"/>
 	<property name="CustomIcon" value="ammo9mmBulletBall"/>
 	<property name="Stacknumber" value="10"/> <!-- STK ammobundle high -->
 	<property name="EconomicValue" value="900"/>
 	<property name="TraderStageTemplate" value="ammoTier1"/><!-- ammoBundle22BulletBall -->
 	<property class="Action0">
-		<property name="Create_item" value="ammo22BulletBallFVWW"/>
+		<property name="Create_item" value="ammo22BulletBallFVG"/>
 	</property>
 </item>
 
-<item name="ammoBundle22BulletHPFVWW">
+<item name="ammoBundle22BulletHPFVG">
 	<property name="Extends" value="ammoBundleMaster"/>
 	<property name="CustomIcon" value="ammo9mmBulletHP"/>
 	<property name="CustomIconTint" value="bd0808"/>
@@ -104,11 +104,11 @@
 	<property name="EconomicValue" value="1400"/>
 	<property name="TraderStageTemplate" value="ammoTier2"/><!-- ammoBundle22BulletHP -->
 	<property class="Action0">
-		<property name="Create_item" value="ammo22BulletHPFVWW"/>
+		<property name="Create_item" value="ammo22BulletHPFVG"/>
 	</property>
 </item>
 
-<item name="ammoBundle22BulletAPFVWW">
+<item name="ammoBundle22BulletAPFVG">
 	<property name="Extends" value="ammoBundleMaster"/>
 	<property name="CustomIcon" value="ammo9mmBulletAP"/>
 	<property name="CustomIconTint" value="2e2d2d"/>
@@ -116,13 +116,13 @@
 	<property name="EconomicValue" value="1400"/>
 	<property name="TraderStageTemplate" value="ammoTier3"/><!-- ammoBundle22BulletAP -->
 	<property class="Action0">
-		<property name="Create_item" value="ammo22BulletAPFVWW"/>
+		<property name="Create_item" value="ammo22BulletAPFVG"/>
 	</property>
 </item>
 
 					<!-- .22 Recycled Ammo -->
 
-<item name="recycledAmmo22BallFVWW">
+<item name="recycledAmmo22BallFVG">
 			<property name="Extends" value="questRewardBundleMaster"/>
 			<property name="CreativeMode" value="Player"/>
 			<property name="CustomIcon" value="bundleAmmo"/>
@@ -137,7 +137,7 @@
 			</property>
 		</item>	
 
-<item name="recycledAmmo22HPFVWW">
+<item name="recycledAmmo22HPFVG">
 			<property name="Extends" value="questRewardBundleMaster"/>
 			<property name="CreativeMode" value="Player"/>
 			<property name="CustomIcon" value="bundleAmmo"/>
@@ -152,7 +152,7 @@
 			</property>
 		</item>
 
-<item name="recycledAmmo22APFVWW">
+<item name="recycledAmmo22APFVG">
 			<property name="Extends" value="questRewardBundleMaster"/>
 			<property name="CreativeMode" value="Player"/>
 			<property name="CustomIcon" value="bundleAmmo"/>
@@ -171,7 +171,7 @@
 
 <!-- .22 Bolt Action -->
 
-<item name="gunRifleT0BoltAction22FVWW">
+<item name="gunRifleT0BoltAction22FVG">
 	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,barrelAttachments,sideAttachments,smallTopAttachments,mediumTopAttachments,largeTopAttachments,stock,bottomAttachments,attPerception,perkDeadEye,attachmentsIncluded,canHaveCosmetic,rifleSkill"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="30"/>
@@ -205,7 +205,7 @@
 	<property class="Action0">
 		<property name="Class" value="Ranged"/>
 		<property name="Delay" value=".5"/> <!-- obsolete if rounds per minute exists -->
-		<property name="Magazine_items" value="ammo22BulletBallFVWW, ammo22BulletHPFVWW, ammo22BulletAPFVWW"/>
+		<property name="Magazine_items" value="ammo22BulletBallFVG, ammo22BulletHPFVG, ammo22BulletAPFVG"/>
 		<property name="Reload_time" value="2.66"/>
 		<property name="Sound_start" value="pipe_pistol_fire"/>
 		<property name="Sound_repeat" value=""/>
@@ -232,7 +232,7 @@
 		<property name="zoomTriggerEffectTriggerPullDualsense" value="PistolZoom"/>
 		<property name="zoomTriggerEffectTriggerPullXbox" value="PistolZoom"/>
 	</property>
-	<effect_group name="gunRifleT0BoltAction22FVWW">
+	<effect_group name="gunRifleT0BoltAction22FVG">
 		<passive_effect name="MaxRange" operation="base_set" value="150" tags="perkDeadEye"/>
 		<passive_effect name="DamageFalloffRange" operation="base_set" value="50" tags="perkDeadEye"/>
 		<passive_effect name="DamageFalloffRange" operation="perc_add" value="-.1,.05" tier="1,6" tags="perkDeadEye"/> <!-- random effective rng -->
@@ -277,7 +277,7 @@
 </item>
 
 <!-- Taurus Raging Hornet -->
-<item name="gunHandgunT0RagingHornetFVWW">
+<item name="gunHandgunT0RagingHornetFVG">
 	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,9mmGun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="44"/>
@@ -309,7 +309,7 @@
 
 	<property class="Action0">
 		<property name="Class" value="Ranged"/>
-		<property name="Magazine_items" value="ammo22BulletBallFVWW, ammo22BulletHPFVWW, ammo22BulletAPFVWW"/>
+		<property name="Magazine_items" value="ammo22BulletBallFVG, ammo22BulletHPFVG, ammo22BulletAPFVG"/>
 		<property name="Sound_start" value="Pistol_Fire"/>
 		<property name="Sound_loop" value="Pistol_Fire"/>
 		<property name="Sound_end" value=""/>
@@ -332,7 +332,7 @@
 		<property name="zoomTriggerEffectPullDualsense" value="PistolZoom"/>
 		<property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
 	</property>
-	<effect_group name="gunHandgunT0RagingHornetFVWW">
+	<effect_group name="gunHandgunT0RagingHornetFVG">
 		<passive_effect name="MaxRange" operation="base_set" value="40" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="150" tags="perkGunslinger"/>
@@ -369,7 +369,7 @@
 
 <!-- Ruger Mk4 -->
 
-<item name="gunHandgunT0RugerMK4FVWW">
+<item name="gunHandgunT0RugerMK4FVG">
 	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,9mmGun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="1"/>
@@ -401,7 +401,7 @@
 
 	<property class="Action0">
 		<property name="Class" value="Ranged"/>
-		<property name="Magazine_items" value="ammo22BulletBallFVWW, ammo22BulletHPFVWW, ammo22BulletAPFVWW"/>
+		<property name="Magazine_items" value="ammo22BulletBallFVG, ammo22BulletHPFVG, ammo22BulletAPFVG"/>
 		<property name="Sound_start" value="smg_fire"/>
 		<property name="Sound_loop" value="smg_fire"/>
 		<property name="Sound_end" value=""/>
@@ -424,7 +424,7 @@
 		<property name="zoomTriggerEffectPullDualsense" value="PistolZoom"/>
 		<property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
 	</property>
-	<effect_group name="gunHandgunT0RugerMK4FVWW">
+	<effect_group name="gunHandgunT0RugerMK4FVG">
 		<passive_effect name="MaxRange" operation="base_set" value="40" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,9mmGun"/>
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="180" tags="perkGunslinger"/>
@@ -464,7 +464,7 @@
 <!-- Ruger 10/22 -->
 
 <!--Reward Bundle-->
-<item name="questRewardBoltAction22BundleFVWW">
+<item name="questRewardBoltAction22BundleFVG">
 	<property name="Extends" value="questRewardBundleMaster"/>
 	<property name="CreativeMode" value="Player"/>
 	<property name="CustomIcon" value="bundleRifle"/>
@@ -472,7 +472,7 @@
 	<property name="ItemTypeIcon" value="bundle"/>
 	<property name="DescriptionKey" value="questRewardBoltAction22BundleDesc"/>
 	<property class="Action0">
-		<property name="Create_item" value="gunRifleT0BoltAction22FVWW, ammo22BulletBallFVWW"/>
+		<property name="Create_item" value="gunRifleT0BoltAction22FVG, ammo22BulletBallFVG"/>
 		<property name="Create_item_count" value="1,30"/>
 	</property>
 </item>

@@ -1,0 +1,18 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,KeepLoaded,english
+ammo22BulletBallFVG,,,,,, .22 Ammo
+ammo22BulletHPFVG,,,,,, HiPower .22 Ammo
+ammo22BulletAPFVG,,,,,, AP .22 Ammo
+ammoBundle22BulletBallFVG,,,,,, Box of .22 Ammo
+ammoBundle22BulletHPFVG,,,,,, Box of HiPower .22 Ammo
+ammoBundle22BulletAPFVG,,,,,, Box of AP .22 Ammo
+recycledAmmo22BallFVG,,,,,, Recycled .22 Ammo
+recycledAmmo22HPFVG,,,,,, Recycled HiPower .22 Ammo
+recycledAmmo22APFVG,,,,,, Recycled Armor Piercing .22 Ammo
+gunRifleT0BoltAction22FVG,,,,,, Survival Rifle
+gunRifleT0BoltAction22FVGDesc,,,,,, A small caliber rifle to help you survive (maybe).
+gunHandgunT0RagingHornetFVG,,,,,, Raging Hornet
+gunHandgunT0RagingHornetFVGDesc,,,,,, A small caliber revolver with an 8 round cylinder.
+gunHandgunT0RugerMK4FVG,,,,,, Ruger MK 4
+gunHandgunT0RugerMK4FVGDesc,,,,,, A small caliber pistol ideal for plinking.
+questRewardBoltAction22BundleFVG,,,,,, .22 Bolt Action Bundle
+questRewardBoltAction22BundleFVGDesc,,,,,, A small caliber rifle to help you survive (maybe).

@@ -53,7 +53,6 @@
     <Content Include="FVG_Weapon_Pack\Config\entitygroups.xml" />
     <Content Include="FVG_Weapon_Pack\Config\items.xml" />
     <Content Include="FVG_Weapon_Pack\Config\item_modifiers.xml" />
-    <Content Include="FVG_Weapon_Pack\Config\Localization.txt" />
     <Content Include="FVG_Weapon_Pack\Config\loot.xml" />
     <Content Include="FVG_Weapon_Pack\Config\materials.xml" />
     <Content Include="FVG_Weapon_Pack\Config\progression.xml" />
@@ -66,16 +65,11 @@
     <Content Include="FVG_Weapon_Pack\Config\XUi\windows.xml" />
     <Content Include="FVG_Weapon_Pack\Config\XUi\xui.xml" />
     <Content Include="FVG_Weapon_Pack\ModInfo.xml" />
-    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\ammo22BulletAPFVWW.png" />
-    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\ammo22BulletBallFVWW.png" />
-    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\ammo22BulletHPFVWW.png" />
     <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\DUMMY.png" />
-    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\gunHandgunT0RagingHornetFVWW.png" />
-    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\gunHandgunT0RugerMK4FVWW.png" />
-    <Content Include="FVG_Weapon_Pack\UIAtlases\ItemIconAtlas\gunRifleT0BoltAction22FVWW.png" />
     <Content Include="FVG_Weapon_Pack\UIAtlases\UIAtlas\DUMMY.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="FVG_Weapon_Pack\Config\Localization.csv" />
     <None Include="FVG_Weapon_Pack\Resources\assets\guns\22BoltActionFVWW.unity3d" />
     <None Include="FVG_Weapon_Pack\Resources\assets\guns\ragingHornetFVWW.unity3d" />
     <None Include="FVG_Weapon_Pack\Resources\assets\guns\rugerMK4FVWW.unity3d" />
