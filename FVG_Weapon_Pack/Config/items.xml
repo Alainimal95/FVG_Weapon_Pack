@@ -2,10 +2,10 @@
 
 <append xpath="/items">
 
-					<!-- .22 cal Ammo -->
+					<!-- .22 Cal Ammo -->
 
 <item name="ammo22BulletBallFVG">
-	<property name="Tags" value="ammo,ammo9mm"/>
+	<property name="Tags" value="ammo,ammo22"/>
 	<property name="DisplayType" value="ammoBullet"/>
 	<property name="HoldType" value="45"/>
 	<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
@@ -19,7 +19,7 @@
 	<property name="SoundPickup" value="bullets_grab"/>
 	<property name="SoundPlace" value="bullets_place"/>
 	<effect_group name="ammo22BulletBallFVG" tiered="false">
-		<passive_effect name="EntityDamage" operation="base_set" value="22" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="EntityDamage" operation="base_set" value="22" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="BlockDamage" operation="base_set" value="4" tags="perkGunslinger"/>
 		<passive_effect name="BlockDamage" operation="base_add" value="12" tags="barrelExplosive"/>
 		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
@@ -39,7 +39,7 @@
 	<property name="SoundPickup" value="bullets_grab"/>
 	<property name="SoundPlace" value="bullets_place"/>
 	<effect_group name="ammo22BulletHPFVG" tiered="false">
-		<passive_effect name="EntityDamage" operation="base_set" value="25" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="EntityDamage" operation="base_set" value="25" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="BlockDamage" operation="base_set" value="5" tags="perkGunslinger"/>
 		<passive_effect name="BlockDamage" operation="base_add" value="11" tags="barrelExplosive"/>
 		<!-- Not supported at this time. If you ask it will be a long answer. It's complicated. <passive_effect name="PiercingProtection" target="other" operation="perc_set" value=".5"/> -->
@@ -60,27 +60,27 @@
 	<property name="SoundPickup" value="bullets_grab"/>
 	<property name="SoundPlace" value="bullets_place"/>
 	<effect_group name="ammo22BulletAPFVG" tiered="false">
-		<passive_effect name="EntityDamage" operation="base_set" value="28" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="EntityDamage" operation="base_set" value="28" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="BlockDamage" operation="base_set" value="6" tags="perkGunslinger"/>
 		<passive_effect name="BlockDamage" operation="base_add" value="10" tags="barrelExplosive"/>
 		<passive_effect name="TargetArmor" operation="perc_add" value="-.5" tags="perkGunslinger"/>
 		<display_value name="dTargetArmor" value="-.5"/>
 		<passive_effect name="EntityPenetrationCount" operation="base_set" value="1" tags="perkGunslinger"/>
 		<display_value name="dTargetPenetration" value="1"/>
-		<!-- <passive_effect name="DegradationPerUse" operation="perc_add" value=".3" tags="perkGunslinger,9mmGun"/>
+		<!-- <passive_effect name="DegradationPerUse" operation="perc_add" value=".3" tags="perkGunslinger,22Gun"/>
 		<display_value name="dDegradationPerUse" value=".3"/> -->
 		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
 		<passive_effect name="DamageModifier" operation="perc_add" value="2" tags="wood"/>
 	</effect_group>
 
 	<effect_group name="perkPenetrator" tiered="false">
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.1" tags="perkGunslinger,9mmGun">
+		<passive_effect name="TargetArmor" operation="perc_add" value="-.1" tags="perkGunslinger,22Gun">
 			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="1"/></passive_effect>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.15" tags="perkGunslinger,9mmGun">
+		<passive_effect name="TargetArmor" operation="perc_add" value="-.15" tags="perkGunslinger,22Gun">
 			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="2"/></passive_effect>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.2" tags="perkGunslinger,9mmGun">
+		<passive_effect name="TargetArmor" operation="perc_add" value="-.2" tags="perkGunslinger,22Gun">
 			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="3"/></passive_effect>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.3" tags="perkGunslinger,9mmGun">
+		<passive_effect name="TargetArmor" operation="perc_add" value="-.3" tags="perkGunslinger,22Gun">
 			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="4"/></passive_effect>
 	</effect_group>
 </item>
@@ -169,13 +169,13 @@
 
 					<!-- .22 cal Weapons -->
 
-<!-- .22 Bolt Action -->
+<!-- .22 Bolt Action (Survival Rifle) -->
 
 <item name="gunRifleT0BoltAction22FVG">
-	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,barrelAttachments,sideAttachments,smallTopAttachments,mediumTopAttachments,largeTopAttachments,stock,bottomAttachments,attPerception,perkDeadEye,attachmentsIncluded,canHaveCosmetic,rifleSkill"/>
-	<property name="DisplayType" value="rangedGun"/>
+	<property name="Tags" value="T0, weapon,ranged,holdBreathAiming,reloadPenalty,gun,barrelAttachments,sideAttachments,smallTopAttachments,mediumTopAttachments,largeTopAttachments,stock,bottomAttachments,attPerception,perkDeadEye,attachmentsIncluded,22Gun,canHaveCosmetic,rifleSkill"/>
+	<property name="DisplayType" value="rangedGunNoMag"/>
 	<property name="HoldType" value="30"/>
-	<property name="Meshfile" value="#@modfolder:/Resources/assets/guns/22BoltActionFVWW.unity3d?22rifle.prefab"/>
+	<property name="Meshfile" value="#@modfolder:/Resources/assets/guns/survivalRifleFVG.unity3d?22riflePrefab.prefab"/>
 	<property name="Material" value="MRifleParts"/>
 	<property name="TintColor" value="101, 84, 67"/>
 	<property name="ScrapTimeOverride" value="10.0"/>
@@ -213,8 +213,7 @@
 		<property name="Sound_empty" value="dryfire"/>
 		<property name="Sound_reload" value="hunting_rifle_reload"/>
 		<property name="AutoReload" value="false"/>
-		<property name="Particles_muzzle_fire" value="gunfire_magnum"/>
-		<property name="Particles_muzzle_fire_fpv" value="gunfire_magnum_fpv"/>
+		<property name="Particles_muzzle_fire" value="gunfire_rifle_hunting"/>
 		<property name="ScopeOffset" value="-.00062,.1115,.125"/>
 		<property name="SideOffset" value="0,0,0"/>
 		<property name="BarrelOffset" value="0,0,0"/>
@@ -232,21 +231,22 @@
 		<property name="zoomTriggerEffectTriggerPullDualsense" value="PistolZoom"/>
 		<property name="zoomTriggerEffectTriggerPullXbox" value="PistolZoom"/>
 	</property>
+	
 	<effect_group name="gunRifleT0BoltAction22FVG">
-		<passive_effect name="MaxRange" operation="base_set" value="150" tags="perkDeadEye"/>
-		<passive_effect name="DamageFalloffRange" operation="base_set" value="50" tags="perkDeadEye"/>
+		<passive_effect name="MaxRange" operation="base_set" value="65" tags="perkDeadEye,22Gun"/>
+		<passive_effect name="DamageFalloffRange" operation="base_set" value="30" tags="perkDeadEye,22Gun"/>
 		<passive_effect name="DamageFalloffRange" operation="perc_add" value="-.1,.05" tier="1,6" tags="perkDeadEye"/> <!-- random effective rng -->
-		<passive_effect name="BlockDamage" operation="base_add" value="-1" tags="perkDeadEye"/> <!-- damage offset -->
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="120" tags="perkDeadEye"/>
 		<passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkDeadEye"/>
-		<passive_effect name="MagazineSize" operation="base_set" value="5" tags="perkDeadEye"/>
+		<passive_effect name="MagazineSize" operation="base_set" value="1" tags="perkDeadEye"/>
 		<passive_effect name="ReloadSpeedMultiplier" operation="base_set" value=".81" tags="perkDeadEye"/> <!-- 2.66s -->
 		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
 		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
 		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
-		<passive_effect name="EntityDamage" operation="base_add" value="3" tags="perkDeadEye"/> <!-- damage offset -->
+		<passive_effect name="EntityDamage" operation="base_add" value="0" tags="perkDeadEye"/> <!-- damage offset -->
 		<passive_effect name="EntityDamage" operation="perc_add" value="-.02,.02" tags="perkDeadEye"/> <!-- random EntityDmg -->
 		<passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkDeadEye"/> <!-- tier bonus -->
+		<passive_effect name="BlockDamage" operation="base_add" value="-1" tags="perkDeadEye"/> <!-- damage offset -->
 		<passive_effect name="BlockDamage" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/> <!-- random BlockDmg -->
 		<passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkDeadEye"/> <!-- tier bonus -->
 
@@ -272,13 +272,18 @@
 		<passive_effect name="DegradationMax" operation="base_set" value="200,400" tier="1,6" tags="perkDeadEye"/>
 		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkDeadEye"/>
 		
-		<passive_effect name="DamageModifier" operation="base_add" value="50" tags="head"/>
+		<passive_effect name="DamageModifier" operation="base_add" value="12" tags="head"/>
+		
+		<!-- Gun reload anim-->
+		<!--<triggered_effect trigger="onSelfReloadStart" action="AnimatorSetBool" target="self" property="ReloadFVG" value="true"/>
+		<triggered_effect trigger="onSelfReloadStop" action="AnimatorSetBool" target="self" property="ReloadFVG" value="false"/>
+		-->
 	</effect_group>
 </item>
 
 <!-- Taurus Raging Hornet -->
 <item name="gunHandgunT0RagingHornetFVG">
-	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,9mmGun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
+	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,22Gun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="44"/>
 	<property name="Meshfile" value="#@modfolder:/Resources/assets/guns/ragingHornetFVWW.unity3d?ragingHornet.prefab"/>
@@ -317,7 +322,6 @@
 		<property name="Sound_reload" value="pistol_reload"/>
 		<property name="AutoReload" value="false"/>
 		<property name="Particles_muzzle_fire" value="gunfire_pistol"/>
-		<property name="Particles_muzzle_fire_fpv" value="gunfire_magnum_fpv"/>
 		<requirement name="CVarCompare" cvar="_underwater" operation="LT" value=".98"/>
 		<property name="triggerEffectTriggerPullDualsense" value="PistolTrigger"/>
 		<property name="triggerEffectTriggerPullXbox" value="PistolTrigger"/>
@@ -333,8 +337,8 @@
 		<property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
 	</property>
 	<effect_group name="gunHandgunT0RagingHornetFVG">
-		<passive_effect name="MaxRange" operation="base_set" value="40" tags="perkGunslinger,9mmGun"/>
-		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="MaxRange" operation="base_set" value="30" tags="perkGunslinger,22Gun"/>
+		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="150" tags="perkGunslinger"/>
 		<passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkGunslinger"/>
 		<passive_effect name="MagazineSize" operation="base_set" value="8" tags="perkGunslinger"/>
@@ -342,7 +346,7 @@
 		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
 		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
 		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
-		<passive_effect name="EntityDamage" operation="base_add" value="1" tags="perkGunslinger"/> <!-- damage offset -->
+		<passive_effect name="EntityDamage" operation="base_add" value="2" tags="perkGunslinger"/> <!-- damage offset -->
 		<passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkGunslinger"/> <!-- tier bonus -->
 		<passive_effect name="BlockDamage" operation="base_add" value="-2.1" tags="perkGunslinger"/> <!-- damage offset -->
 		<passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkGunslinger"/> <!-- tier bonus -->
@@ -359,18 +363,18 @@
 		<passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.3" tags="perkGunslinger"/>
 		<passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".3" tags="perkGunslinger"/>
 
-		<passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2.0" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2.0" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="WeaponHandling" operation="base_set" value=".95" tags="perkGunslinger"/> <!-- crosshair reset speed -->
 
-		<passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkGunslinger,9mmGun"/>
-		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkGunslinger,22Gun"/>
+		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkGunslinger,22Gun"/>
 	</effect_group>
 </item>
 
 <!-- Ruger Mk4 -->
 
 <item name="gunHandgunT0RugerMK4FVG">
-	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,9mmGun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
+	<property name="Tags" value="T0,weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,22Gun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="1"/>
 	<property name="Meshfile" value="#@modfolder:Resources/assets/guns/rugerMK4FVWW.unity3d?ruger_MK4.prefab"/>
@@ -409,7 +413,6 @@
 		<property name="Sound_reload" value="pistol_reload"/>
 		<property name="AutoReload" value="false"/>
 		<property name="Particles_muzzle_fire" value="gunfire_pistol"/>
-		<property name="Particles_muzzle_fire_fpv" value="gunfire_magnum_fpv"/>
 		<requirement name="CVarCompare" cvar="_underwater" operation="LT" value=".98"/>
 		<property name="triggerEffectTriggerPullDualsense" value="PistolTrigger"/>
 		<property name="triggerEffectTriggerPullXbox" value="PistolTrigger"/>
@@ -425,8 +428,8 @@
 		<property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
 	</property>
 	<effect_group name="gunHandgunT0RugerMK4FVG">
-		<passive_effect name="MaxRange" operation="base_set" value="40" tags="perkGunslinger,9mmGun"/>
-		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="MaxRange" operation="base_set" value="40" tags="perkGunslinger,22Gun"/>
+		<passive_effect name="DamageFalloffRange" operation="base_set" value="12" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="180" tags="perkGunslinger"/>
 		<passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkGunslinger"/>
 		<passive_effect name="MagazineSize" operation="base_set" value="20" tags="perkGunslinger"/>
@@ -434,6 +437,7 @@
 		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
 		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
 		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+		<passive_effect name="EntityDamage" operation="base_add" value="-2" tags="perkGunslinger"/> <!-- damage offset -->
 		<passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkGunslinger"/> <!-- tier bonus -->
 		<passive_effect name="BlockDamage" operation="base_add" value="-2.1" tags="perkGunslinger"/> <!-- damage offset -->
 		<passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkGunslinger"/> <!-- tier bonus -->
@@ -450,11 +454,11 @@
 		<passive_effect name="KickDegreesHorizontalMin" operation="base_set" value="-.3" tags="perkGunslinger"/>
 		<passive_effect name="KickDegreesHorizontalMax" operation="base_set" value=".3" tags="perkGunslinger"/>
 
-		<passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2.0" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="IncrementalSpreadMultiplier" operation="base_set" value="2.0" tags="perkGunslinger,22Gun"/>
 		<passive_effect name="WeaponHandling" operation="base_set" value=".95" tags="perkGunslinger"/> <!-- crosshair reset speed -->
 
-		<passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkGunslinger,9mmGun"/>
-		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkGunslinger,9mmGun"/>
+		<passive_effect name="DegradationMax" operation="base_set" value="100,200" tier="1,6" tags="perkGunslinger,22Gun"/>
+		<passive_effect name="DegradationPerUse" operation="base_set" value="1" tags="perkGunslinger,22Gun"/>
 	</effect_group>
 </item>
 
@@ -462,6 +466,7 @@
 
 
 <!-- Ruger 10/22 -->
+
 
 <!--Reward Bundle-->
 <item name="questRewardBoltAction22BundleFVG">

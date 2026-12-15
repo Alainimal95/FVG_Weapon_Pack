@@ -3,9 +3,9 @@
 - Swap out hunter model for hornet
 - Add 10/22
 - Update existing bundle suffixes
-- Revisit/fix loot tables
 - Add other gameplay functionality (trading, rewards, etc)
 - Remove hi power and AP .22 ammo
+- Add "simple repair kit"" for .22 weapons
 
 ### 9mm
 - Taurus 905
