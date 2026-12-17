@@ -11,5 +11,9 @@
 		<item_property_overrides name="gunHandgunT0RugerMK4FVG">
 			<property name="ScopeCameraOffset" value="-0.0005,-.031,.0"/> <!-- Left/Right, Down/Up, Back/Front -->
 		</item_property_overrides>
+
+		<item_property_overrides name="gunRifleT0Ruger1022FVG">
+			<property name="ScopeCameraOffset" value="-0.0008,.0045,.25"/> <!-- Left/Right, Down/Up, Back/Front -->
+		</item_property_overrides>
 </append>
 </configs>

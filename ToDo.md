@@ -1,10 +1,8 @@
 # To Do:
-- Adjust effects on .22 cal guns
 - Swap out hunter model for hornet
-- Add 10/22
-- Update existing bundle suffixes
+- Update suffix on mk4 (pending necessary edit)
 - Add other gameplay functionality (trading, rewards, etc)
-- Remove hi power and AP .22 ammo
+- replace icon for .22 ball (make brass or copper tip)
 - Add "simple repair kit"" for .22 weapons
 
 ### 9mm

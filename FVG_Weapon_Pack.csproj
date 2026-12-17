@@ -58,6 +58,7 @@
     <Content Include="FVG_Weapon_Pack\Config\progression.xml" />
     <Content Include="FVG_Weapon_Pack\Config\quests.xml" />
     <Content Include="FVG_Weapon_Pack\Config\recipes.xml" />
+    <Content Include="FVG_Weapon_Pack\Config\sounds.xml" />
     <Content Include="FVG_Weapon_Pack\Config\spawning.xml" />
     <Content Include="FVG_Weapon_Pack\Config\traders.xml" />
     <Content Include="FVG_Weapon_Pack\Config\XUi\controls.xml" />
