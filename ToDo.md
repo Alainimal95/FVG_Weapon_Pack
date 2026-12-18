@@ -1,6 +1,4 @@
 # To Do:
-- Add/fix traders, loot
-- Check extended mag functionality
 - Add "simple repair kit"" for .22 weapons
 
 ### 9mm

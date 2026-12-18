@@ -100,7 +100,7 @@
 	<property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
 	<property name="RepairExpMultiplier" value="10.8"/>
 	<property name="LightValue" value=".45"/>
-	<property name="EconomicValue" value="100"/>
+	<property name="EconomicValue" value="150"/>
 	<property name="TraderStageTemplate" value="baseTier0"/><!-- gunRifleT1HuntingRifle -->
 	<property name="UnlockedBy" value="craftingRifles"/><!-- perkDeadEye,gunRifleT1HuntingRifleSchematic, -->
 	<property name="ShowQuality" value="true"/>
@@ -211,7 +211,7 @@
 	<property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
 	<property name="RepairExpMultiplier" value="10.8"/>
 	<property name="LightValue" value=".45"/>
-	<property name="EconomicValue" value="100"/>
+	<property name="EconomicValue" value="150"/>
 	<property name="TraderStageTemplate" value="baseTier0"/><!-- gunHandgunT0PipePistol -->
 	<property name="ShowQuality" value="true"/>
 	<property name="SoundUnholster" value="weapon_unholster"/>
@@ -302,7 +302,7 @@
 	<property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
 	<property name="RepairExpMultiplier" value="10.8"/>
 	<property name="LightValue" value=".45"/>
-	<property name="EconomicValue" value="200"/>
+	<property name="EconomicValue" value="150"/>
 	<property name="TraderStageTemplate" value="baseTier0"/><!-- gunHandgunT0PipePistol -->
 	<property name="ShowQuality" value="true"/>
 	<property name="SoundUnholster" value="weapon_unholster"/>
@@ -396,7 +396,7 @@
 	<property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
 	<property name="RepairExpMultiplier" value="10.8"/>
 	<property name="LightValue" value=".45"/>
-	<property name="EconomicValue" value="5000"/>
+	<property name="EconomicValue" value="150"/>
 	<property name="TraderStageTemplate" value="baseTier0"/>
 	<property name="ShowQuality" value="true"/>
 	<property name="SoundUnholster" value="weapon_unholster"/>
