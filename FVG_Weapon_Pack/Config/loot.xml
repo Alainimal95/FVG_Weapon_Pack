@@ -126,21 +126,20 @@
 	
 	<!--Tier 1-->
 	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletBall' and @loot_prob_template='QuestT1Prob']">
-		<item name="ammo22BulletBallFVG" count="200" loot_prob_template="QuestT1Prob"/>
-		<item name="ammo22BulletHPFVG" count="100" loot_prob_template="QuestT1Prob"/>
+		<item name="ammo22BulletBallFVG" count="150" loot_prob_template="QuestT1Prob"/>
 	</insertAfter>
-	
-	<!--Tier 2-->
+<!--	
+	Tier 2
 	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletHP' and @loot_prob_template='QuestT2Prob']">
 		<item name="ammo22BulletHPFVG" count="200" loot_prob_template="QuestT2Prob"/>
 		<item name="ammo22BulletAPFVG" count="100" loot_prob_template="QuestT2Prob"/>
 	</insertAfter>
 	
-	<!--Tier 3-->
+	Tier 3
 	<insertAfter xpath="//lootgroup[@name='groupQuestAmmo']/item[@name='ammo9mmBulletAP' and @loot_prob_template='QuestT3Prob']">
 		<item name="ammo22BulletAPFVG" count="200" loot_prob_template="QuestT3Prob"/>
 	</insertAfter>
-	
+-->
 	
 	
 </configs>

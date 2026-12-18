@@ -2,6 +2,8 @@
 
 <append xpath="/items">
 
+				<!--  ======= AMMO ======= -->
+	
 					<!-- .22 Cal Ammo -->
 
 <item name="ammo22BulletBallFVG">
@@ -27,61 +29,6 @@
 	</effect_group>
 </item>
 
-<!--
-<item name="ammo22BulletHPFVG">
-	<property name="Extends" value="ammo22BulletBallFVG"/>
-	<property name="Tags" value="ammo9mm"/>
-	<property name="DisplayType" value="ammoBulletHP"/>
-	<property name="CustomIconTint" value="bd0808"/>
-	<property name="EconomicValue" value="14"/>
-	<property name="TraderStageTemplate" value="ammoTier2"/>
-	<property name="DescriptionKey" value="ammoHiPowerGroupDesc"/> 
-	<property name="SoundPickup" value="bullets_grab"/>
-	<property name="SoundPlace" value="bullets_place"/>
-	<effect_group name="ammo22BulletHPFVG" tiered="false">
-		<passive_effect name="EntityDamage" operation="base_set" value="25" tags="perkGunslinger,22Gun"/>
-		<passive_effect name="BlockDamage" operation="base_set" value="5" tags="perkGunslinger"/>
-		<passive_effect name="BlockDamage" operation="base_add" value="11" tags="barrelExplosive"/>
-		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
-		<passive_effect name="DamageModifier" operation="perc_add" value="2" tags="wood"/>
-	</effect_group>
-</item>
-
-<item name="ammo22BulletAPFVG">
-	<property name="Extends" value="ammo22BulletBallFVG"/>
-	<property name="Tags" value="ammo9mm"/>
-	<property name="DisplayType" value="ammoBulletAP"/>
-	<property name="CustomIconTint" value="2e2d2d"/>
-	<property name="EconomicValue" value="14"/>
-	<property name="TraderStageTemplate" value="ammoTier3"/>
-	<property name="DescriptionKey" value="ammoAPGroupDesc"/>
-	<property name="SoundPickup" value="bullets_grab"/>
-	<property name="SoundPlace" value="bullets_place"/>
-	<effect_group name="ammo22BulletAPFVG" tiered="false">
-		<passive_effect name="EntityDamage" operation="base_set" value="28" tags="perkGunslinger,22Gun"/>
-		<passive_effect name="BlockDamage" operation="base_set" value="6" tags="perkGunslinger"/>
-		<passive_effect name="BlockDamage" operation="base_add" value="10" tags="barrelExplosive"/>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.5" tags="perkGunslinger"/>
-		<display_value name="dTargetArmor" value="-.5"/>
-		<passive_effect name="EntityPenetrationCount" operation="base_set" value="1" tags="perkGunslinger"/>
-		<display_value name="dTargetPenetration" value="1"/>
-		<passive_effect name="DamageModifier" operation="perc_add" value="-.8" tags="earth"/>
-		<passive_effect name="DamageModifier" operation="perc_add" value="2" tags="wood"/>
-	</effect_group>
-
-	<effect_group name="perkPenetrator" tiered="false">
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.1" tags="perkGunslinger,22Gun">
-			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="1"/></passive_effect>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.15" tags="perkGunslinger,22Gun">
-			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="2"/></passive_effect>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.2" tags="perkGunslinger,22Gun">
-			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="3"/></passive_effect>
-		<passive_effect name="TargetArmor" operation="perc_add" value="-.3" tags="perkGunslinger,22Gun">
-			<requirement name="ProgressionLevel" progression_name="perkPenetrator" operation="Equals" value="4"/></passive_effect>
-	</effect_group>
-</item>
--->
-
 <item name="ammoBundle22BulletBallFVG">
 	<property name="Extends" value="ammoBundleMaster"/>
 	<property name="CustomIcon" value="ammo9mmBulletBall"/>
@@ -92,32 +39,22 @@
 		<property name="Create_item" value="ammo22BulletBallFVG"/>
 	</property>
 </item>
-<!--
-<item name="ammoBundle22BulletHPFVG">
-	<property name="Extends" value="ammoBundleMaster"/>
-	<property name="CustomIcon" value="ammo9mmBulletHP"/>
-	<property name="CustomIconTint" value="bd0808"/>
-	<property name="Stacknumber" value="10"/>
-	<property name="EconomicValue" value="1400"/>
-	<property name="TraderStageTemplate" value="ammoTier2"/>
-	<property class="Action0">
-		<property name="Create_item" value="ammo22BulletHPFVG"/>
-	</property>
-</item>
 
-<item name="ammoBundle22BulletAPFVG">
-	<property name="Extends" value="ammoBundleMaster"/>
-	<property name="CustomIcon" value="ammo9mmBulletAP"/>
-	<property name="CustomIconTint" value="2e2d2d"/>
-	<property name="Stacknumber" value="10"/>
-	<property name="EconomicValue" value="1400"/>
-	<property name="TraderStageTemplate" value="ammoTier3"/>
-	<property class="Action0">
-		<property name="Create_item" value="ammo22BulletAPFVG"/>
-	</property>
-</item>
--->
-					<!-- .22 Recycled Ammo -->
+					<!-- .45 Cal Ammo -->
+
+					<!-- 5.7 Ammo -->
+
+					<!-- .357 Cal Ammo -->
+	
+					<!-- 5.56 Ammo -->
+
+					<!-- .50 Cal Ammo -->
+
+					<!-- Shotgun Ammo -->
+
+					<!-- Special Ammo -->
+	
+					<!-- Recycled Ammo -->
 
 <item name="recycledAmmo22BallFVG">
 			<property name="Extends" value="questRewardBundleMaster"/>
@@ -132,39 +69,12 @@
 				<property name="Create_item" value="resourceBulletTip,resourceGunPowder,resourceBulletCasing"/>
 				<property name="Create_item_count" value="40,40,40"/>
 			</property>
-		</item>	
-<!--
-<item name="recycledAmmo22HPFVG">
-			<property name="Extends" value="questRewardBundleMaster"/>
-			<property name="CreativeMode" value="Player"/>
-			<property name="CustomIcon" value="bundleAmmo"/>
-			<property name="CustomIconTint" value="ff00ff"/>
-			<property name="ItemTypeIcon" value="bundle"/>
-			<property name="DescriptionKey" value="recycledAmmoSonjaDesc"/>
-			<property name="Stacknumber" value="10"/>
-			<property name="Group" value="Ammo/Weapons,Melee Weapons"/>
-			<property class="Action0">
-				<property name="Create_item" value="resourceBulletTip,resourceGunPowder,resourceBulletCasing"/>
-				<property name="Create_item_count" value="40,40,40"/>
-			</property>
 		</item>
 
-<item name="recycledAmmo22APFVG">
-			<property name="Extends" value="questRewardBundleMaster"/>
-			<property name="CreativeMode" value="Player"/>
-			<property name="CustomIcon" value="bundleAmmo"/>
-			<property name="CustomIconTint" value="ff00ff"/>
-			<property name="ItemTypeIcon" value="bundle"/>
-			<property name="DescriptionKey" value="recycledAmmoSonjaDesc"/>
-			<property name="Stacknumber" value="10"/>
-			<property name="Group" value="Ammo/Weapons,Melee Weapons"/>
-			<property class="Action0">
-				<property name="Create_item" value="resourceBulletTip,resourceGunPowder,resourceBulletCasing"/>
-				<property name="Create_item_count" value="40,40,40"/>
-			</property>
-		</item>		
--->
-					<!-- .22 cal Weapons -->
+	
+				<!--  ======= WEAPONS ======= -->
+	
+					<!-- .22 Cal Weapons -->
 
 <!-- .22 Bolt Action (Survival Rifle) -->
 
@@ -283,9 +193,9 @@
 	<property name="Tags" value="weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,22Gun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="44"/>
-	<property name="Meshfile" value="#@modfolder:/Resources/assets/guns/ragingHornetFVWW.unity3d?ragingHornet.prefab"/>
+	<property name="Meshfile" value="#@modfolder:/Resources/assets/guns/ragingHornetFVG.unity3d?ragingHornetPrefab.prefab"/>
 	<property name="Material" value="Mmetal"/>
-	<property name="TintColor" value="40, 40, 40"/>
+	<property name="TintColor" value="255, 255, 255"/>
 	<property name="ScrapTimeOverride" value="10.0"/>
 	<property name="RepairTools" value="resourceMetalPipe"/>
 	<property name="DegradationBreaksAfter" value="false"/>
@@ -329,7 +239,7 @@
 		<property name="Class" value="Zoom"/>
 		<property name="Zoom_max_out" value="55"/>
 		<property name="Zoom_max_in" value="55"/>
-		<property name="SightsCameraOffset" value="0,.0008,0"/>
+		<property name="SightsCameraOffset" value="-0.0001,.028,0"/>
 		<property name="zoomTriggerEffectPullDualsense" value="PistolZoom"/>
 		<property name="zoomTriggerEffectPullXb" value="PistolZoom"/>
 	</property>
@@ -374,9 +284,9 @@
 	<property name="Tags" value="T0,weapon,ranged,holdBreathAiming,reloadPenalty,gun,shortRange,revolver,barrelAttachments,sideAttachments,smallTopAttachments,attAgility,perkGunslinger,22Gun,attachmentsIncluded,canHaveCosmetic,handgunSkill,rangerDamage"/>
 	<property name="DisplayType" value="rangedGun"/>
 	<property name="HoldType" value="1"/>
-	<property name="Meshfile" value="#@modfolder:Resources/assets/guns/rugerMK4FVWW.unity3d?ruger_MK4.prefab"/>
+	<property name="Meshfile" value="#@modfolder:Resources/assets/guns/rugerMK4FVG.unity3d?ruger_MK4.prefab"/>
 	<property name="Material" value="Mmetal"/>
-	<property name="TintColor" value="40, 40, 40"/>
+	<property name="TintColor" value="200, 200, 200"/>
 	<property name="ScrapTimeOverride" value="10.0"/>
 	<property name="RepairTools" value="resourceMetalPipe"/>
 	<property name="DegradationBreaksAfter" value="false"/>
@@ -476,17 +386,13 @@
 	<property name="DegradationBreaksAfter" value="false"/>
 	<property name="SoundJammed" value="weapon_jam"/>
 	<property name="Attachments" value="meleeToolFlashlight02"/>
-	<property name="CrosshairOnAim" value="true"/>
-	<!-- aimTest -->
-	<property name="CrosshairUpAfterShot" value="true"/>
-	<!-- aimTest -->
+	<property name="CrosshairOnAim" value="true"/> <!-- aimTest -->
+	<property name="CrosshairUpAfterShot" value="true"/> <!-- aimTest -->
 	<property name="Sound_Sight_In" value="rifle_sight_in"/>
 	<property name="Sound_Sight_Out" value="rifle_sight_out"/>
-	<property name="LightSource" value="lightSource"/>
-	<!-- Start: Needed for the attachment flashlight -->
+	<property name="LightSource" value="lightSource"/> <!-- Start: Needed for the attachment flashlight -->
 	<property name="ActivateObject" value="Attachments/flashlight/lightSource"/>
-	<property name="AttachmentFlashlight" value="meleeToolFlashlight02"/>
-	<!-- End: Needed for the attachment flashlight -->
+	<property name="AttachmentFlashlight" value="meleeToolFlashlight02"/> <!-- End: Needed for the attachment flashlight -->
 	<property name="Group" value="Ammo/Weapons,Ranged Weapons"/>
 	<property name="RepairExpMultiplier" value="10.8"/>
 	<property name="LightValue" value=".45"/>
@@ -500,8 +406,7 @@
 
 	<property class="Action0">
 		<property name="Class" value="Ranged"/>
-		<property name="Delay" value=".5"/>
-		<!-- obsolete if rounds per minute exists -->
+		<property name="Delay" value=".5"/> <!-- obsolete if rounds per minute exists -->
 		<property name="Magazine_items" value="ammo22BulletBallFVG"/>
 		<property name="Reload_time" value="2.5"/>
 		<property name="Sound_start" value="1022_fire"/>
@@ -528,29 +433,22 @@
 	<effect_group name="gunRifleT0Ruger1022FVG">
 		<passive_effect name="MaxRange" operation="base_set" value="150" tags="perkDeadEye"/>
 		<passive_effect name="DamageFalloffRange" operation="base_set" value="80" tags="perkDeadEye"/>
-		<passive_effect name="DamageFalloffRange" operation="perc_add" value="-.1,.05" tier="1,6" tags="perkDeadEye"/>
-		<!-- random effective rng -->
+		<passive_effect name="DamageFalloffRange" operation="perc_add" value="-.1,.05" tier="1,6" tags="perkDeadEye"/> <!-- random effective rng -->
 		<passive_effect name="RoundsPerMinute" operation="base_set" value="180" tags="perkDeadEye"/>
 		<passive_effect name="BurstRoundCount" operation="base_set" value="1" tags="perkDeadEye"/>
-		<passive_effect name="MagazineSize" operation="base_set" value="12" tags="perkDeadEye"/>
-		<passive_effect name="ReloadSpeedMultiplier" operation="base_set" value="1" tags="perkDeadEye"/>
-		<!-- 2.7s -->
+		<passive_effect name="MagazineSize" operation="base_set" value="10" tags="perkDeadEye"/>
+		<passive_effect name="ReloadSpeedMultiplier" operation="base_set" value="1" tags="perkDeadEye"/> <!-- 2.7s -->
 		<passive_effect name="ModSlots" operation="base_set" value="1,1,1,2,2,3" tier="1,2,3,4,5,6"/>
 		<passive_effect name="ModPowerBonus" operation="perc_add" value=".10" tags="EntityDamage,BlockDamage"/>
 		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
-		<passive_effect name="EntityDamage" operation="base_add" value="-1" tags="perkDeadEye"/>
-		<!-- damage offset -->
-		<passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkDeadEye"/>
-		<!-- tier bonus -->
-		<passive_effect name="BlockDamage" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/>
-		<!-- random BlockDmg -->
-		<passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkDeadEye"/>
-		<!-- tier bonus -->
-		<passive_effect name="WeaponHandling" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/>
-		<!-- random WeaponHandling -->
+		<passive_effect name="EntityDamage" operation="base_add" value="-1" tags="perkDeadEye"/> <!-- damage offset -->
+		<passive_effect name="EntityDamage" operation="perc_add" value=".05,.25" tier="2,6" tags="perkDeadEye"/> <!-- tier bonus -->
+		<passive_effect name="BlockDamage" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/> <!-- random BlockDmg -->
+		<passive_effect name="BlockDamage" operation="perc_add" value=".15,.75" tier="2,6" tags="perkDeadEye"/> <!-- tier bonus -->
+		<passive_effect name="WeaponHandling" operation="perc_add" value="-.08,.08" tags="perkDeadEye"/> <!-- random WeaponHandling -->
 
-		<passive_effect name="SpreadDegreesVertical" operation="base_set" value="6" tags="perkDeadEye"/>
-		<passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="6" tags="perkDeadEye"/>
+		<passive_effect name="SpreadDegreesVertical" operation="base_set" value="4" tags="perkDeadEye"/>
+		<passive_effect name="SpreadDegreesHorizontal" operation="base_set" value="4" tags="perkDeadEye"/>
 		<passive_effect name="SpreadMultiplierAiming" operation="base_set" value=".06" tags="perkDeadEye"/>
 		<passive_effect name="SpreadMultiplierCrouching" operation="base_set" value=".8" tags="perkDeadEye"/>
 		<passive_effect name="SpreadMultiplierWalking" operation="base_set" value="1.5" tags="perkDeadEye"/>
@@ -570,7 +468,24 @@
 		<passive_effect name="DamageModifier" operation="base_add" value="18" tags="head"/>
 	</effect_group>
 </item>
-	
+
+							<!-- .45 Cal Weapons -->
+
+							<!-- 5.7 Weapons -->
+
+							<!-- .357 Cal Weapons -->
+
+							<!-- 5.56 Weapons -->
+
+							<!-- .50 Cal Weapons -->
+
+							<!-- Shotguns -->
+
+							<!-- Special Weapons -->
+
+
+						<!--  ======= MISC ======= -->
+
 <!--Reward Bundle-->
 <item name="questRewardBoltAction22BundleFVG">
 	<property name="Extends" value="questRewardBundleMaster"/>

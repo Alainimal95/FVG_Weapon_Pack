@@ -5,7 +5,7 @@
 		</item_property_overrides>
 	
 		<item_property_overrides name="gunHandgunT0RagingHornetFVG">
-			<property name="ScopeCameraOffset" value="-0.0005,-.0077,.0"/> <!-- Left/Right, Down/Up, Back/Front --> 
+			<property name="ScopeCameraOffset" value="-0.0007,-.007,.0"/> <!-- Left/Right, Down/Up, Back/Front --> 
 		</item_property_overrides>
 		
 		<item_property_overrides name="gunHandgunT0RugerMK4FVG">
