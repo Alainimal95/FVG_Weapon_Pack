@@ -7,4 +7,7 @@
 		<item name="gunRifleT0Ruger1022FVG" quality="1,5"/>
 	</append>
 
+	<append xpath="//trader_item_group[@name='tools']">
+		<item name="resourceRepairKitSimpleFVG" count="1,8"/>
+	</append>
 </configs>

@@ -8,7 +8,7 @@ Contains the following:
 - Cheap early game guns. Easy to obtain and repair, craftable by anyone.
 - Best used for parts later on.
 - No stat boosts like the base guns, just the vanilla stat variations. 
-- Repair with pipes
+- Repair with simple repair kits
 
 ### Weapons
 - Survival rifle (Bolt action .22LR)
@@ -18,5 +18,4 @@ Contains the following:
 
 ### Ammo
 - .22 regular
-- .22 HiPower
-- .22 AP
+

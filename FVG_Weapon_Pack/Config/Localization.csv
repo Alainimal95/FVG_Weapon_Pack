@@ -1,4 +1,6 @@
 Key,File,Type,UsedInMainMenu,NoTranslate,KeepLoaded,english
+resourceRepairKitSimpleFVG,,,,,, Simple Repair Kit
+resourceRepairKitSimpleFVGDesc,,,,,, Simple tools and salvaged materials for easily repairing .22 caliber guns.
 ammo22BulletBallFVG,,,,,, .22 Ammo
 ammo22BulletHPFVG,,,,,, HiPower .22 Ammo
 ammo22BulletAPFVG,,,,,, AP .22 Ammo

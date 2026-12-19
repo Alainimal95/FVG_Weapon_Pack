@@ -36,6 +36,20 @@
 		<lootgroup name="FVG22Empty" count="all"/>
 	</insertAfter>
 	
+	<!-- Simple Repair Kit -->
+
+	<append xpath="//lootgroup[@name='groupUtilityItems' or @name='groupWorkbenchLoot03']">
+		<item name="resourceRepairKitSimpleFVG" count="2,4"/>
+	</append>
+	
+	<append xpath="//lootgroup[@name='groupQuestResourcesT1']">
+		<item name="resourceRepairKitSimpleFVG" count="10"/>
+	</append>
+	
+	<append xpath="//lootgroup[@name='groupRollingToolbox02' or @name='groupBackpacks02']">
+		<item name="resourceRepairKitSimpleFVG" count="2,4" loot_prob_template="medLow"/>/>
+	</append>
+	
 	<!-- New T0 22 Weapon Groups -->
 	
 	<insertAfter xpath="//lootgroup[@name='FVG22Empty']">
